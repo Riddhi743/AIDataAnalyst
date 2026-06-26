@@ -1,0 +1,55 @@
+#envirnment
+.env
+
+# Python 
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+dist/
+build/
+*.so
+
+# Vector store 
+chroma_storage/
+
+# Data uploads 
+# Allow sample PDFs 
+!data/uploads/*.pdf
+# Exclude everything else 
+data/uploads/*.csv
+data/uploads/*.xlsx
+data/uploads/*.json
+data/uploads/*.txt
+
+# ML model cache 
+.cache/
+*.pkl
+*.joblib
+
+# Sentence transformers cache 
+sentence_transformers/
+models/
+
+# OS 
+.DS_Store
+.DS_Store?
+Thumbs.db
+desktop.ini
+
+#IDE 
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# Docker 
+# (docker-compose.yml and Dockerfiles ARE committed)
+.dockerignore
